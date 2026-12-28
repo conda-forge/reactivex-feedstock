@@ -1,4 +1,4 @@
-{% set version = "6.1.2" %}
+{% set version = "6.2.0" %}
 
 package:
   name: reactivex
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/r/reactivex/reactivex-{{ version }}.tar.gz
-  sha256: cf5abc2a69d12f941c0027bb27b58f47e9e3747277f0e3b18600e54e5a810ee3
+  sha256: 55a839e4679839789a0502424f75837ae2229bf206d863a3515fdd0ea71a228a
 
 build:
   noarch: python
